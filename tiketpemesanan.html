@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Wisata_Kebun Binatang Bandung</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e6f7ff;
+            margin: 20px;
+        }
+        h1 {
+
+            text-align: center;
+            color: #0077b6;
+        }
+        form {
+            background: green;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: auto;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        .inline {
+            width: auto;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background: #0077b6;
+            color: white;
+            border: none;
+            width: 100%;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Form Reservasi Wisata Kebun Binatang Bandung</h1>
+
+<form>
+
+    <!-- Hidden -->
+    <input type="hidden" name="id_partner" value="KebunBinatng123">
+
+    <!-- Password PIN -->
+    <label>PIN (6 digit):</label>
+    <input type="password" name="pin" pattern="[0-9]{8}" required placeholder="Masukkan 8 digit PIN">
+
+    <!-- Lokasi Penjemputan -->
+    <label>Provinsi:</label>
+    <select required>
+        <option>Jawa Barat</option>
+        <option>jawa tengah</option>
+        <option>jawa timur</option>
+    </select>
+
+    <label>Kota:</label>
+    <select required>
+        <option>Bandung</option>
+        <option>Cimahi</option>
+        <option>Bogor</option>
+    </select>
+
+    <label>Meeting Point:</label>
+    <select required>
+        <option>Bandara</option>
+        <option>Stasiun</option>
+        <option>Terminal</option>
+    </select>
+
+    <!-- Pencarian Paket -->
+    <label>Cari Paket Wisata:</label>
+    <input type="search" placeholder="Contoh:Kebun Binatang Bandung">
+
+    <!-- Tanggal & Waktu -->
+    <label>Tanggal Keberangkatan:</label>
+    <input type="date" required>
+
+    <label>Jam Kumpul:</label>
+    <input type="time" required>
+
+    <!-- Kapasitas -->
+    <label>Jumlah Peserta (1-20):</label>
+    <input type="number" min="1" max="30" required>
+
+    <!-- URL -->
+    <label>Link Media Sosial:</label>
+    <input type="url" placeholder="https://instagram.com/...">
+
+    <!-- Color -->
+    <label>Warna Baju Grup:</label>
+    <input type="color">
+
+    <!-- Radio -->
+    <label>Metode Pembayaran:</label>
+    <input type="radio" name="bayar" class="online"> Full Payment
+    <input type="radio" name="bayar" class="online"> DP 50%
+
+    <!-- Checkbox -->
+    <label>Fasilitas Ekstra:</label>
+    <input type="checkbox" class="inline"> Wahana edukasi dan interaksi satwa <br>
+    <input type="checkbox" class="inline"> Aktivutas fisik dan satwa tunggang <br>
+    <input type="checkbox" class="inline"> Fasilitas umum dan kenyamanan <br>
+     <input type="checkbox" class="inline">Transfortasi dan hiburan <br>
+ <input type="checkbox" class="inline"> Kuliner dan souvenir <br>
+
+    <!-- File -->
+    <label>Upload KTP/Paspor:</label>
+    <input type="file" required>
+
+    <!-- Submit -->
+    <button type="submit">Kirim Reservasi</button>
+
+</form>
+
+</body>
+</html>
